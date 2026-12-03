@@ -11,6 +11,11 @@ def square(value):
     return value * value
 
 
+def cube(value):
+    """Return the cube of value."""
+    return value * value * value
+
+
 def absolute(value: float) -> float:
     """Return the absolute value of a number."""
     return abs(value)
