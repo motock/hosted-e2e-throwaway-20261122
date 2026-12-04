@@ -6,6 +6,11 @@ def add(left: float, right: float) -> float:
     return left + right
 
 
+def halve(value):
+    """Return value divided by 2."""
+    return value / 2
+
+
 def square(value):
     """Return the square of value."""
     return value * value
