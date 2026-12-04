@@ -1,1 +1,0 @@
-{"step":"tests","summary":"Committed four regression tests; confirmed they fail because halve is missing.","next_hint":"Implement halve, run scoped tests and lint, then commit and push."}
