@@ -6,6 +6,13 @@ def add(left: float, right: float) -> float:
     return left + right
 
 
+def remainder(a, b):
+    """Return a % b, raising ValueError when b is zero."""
+    if b == 0:
+        raise ValueError("b must not be zero")
+    return a % b
+
+
 def square(value):
     """Return the square of value."""
     return value * value
